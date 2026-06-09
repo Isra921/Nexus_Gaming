@@ -87,10 +87,11 @@
 .banner-slide {
   position: absolute;
   inset: 0;
-  background-position: center;
-  background-size: cover;
+  background-position: right center;
+  background-size: auto 112%;
   opacity: 0;
   transform: scale(1.06);
+  transform-origin: right center;
   transition:
     opacity 900ms ease,
     transform 6200ms ease;
@@ -105,11 +106,19 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(7, 8, 23, 0.92), rgba(7, 8, 23, 0.5) 48%, rgba(7, 8, 23, 0.82)),
-    linear-gradient(180deg, rgba(7, 8, 23, 0.08), rgba(7, 8, 23, 0.95)),
-    url("../assets/images/iridescent-wave.png") center / cover no-repeat;
-  mix-blend-mode: normal;
-  opacity: 0.94;
+    linear-gradient(90deg, rgba(7, 8, 23, 0.92) 0%, rgba(7, 8, 23, 0.72) 38%, rgba(7, 8, 23, 0.22) 70%, rgba(7, 8, 23, 0.36) 100%),
+    linear-gradient(180deg, rgba(7, 8, 23, 0.05), rgba(7, 8, 23, 0.78));
+  pointer-events: none;
+}
+
+.banner-tint::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/images/iridescent-wave.png") right center / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.34;
+  pointer-events: none;
 }
 
 .hero-content {
@@ -118,6 +127,7 @@
   display: grid;
   gap: 1.15rem;
   padding-block: 5.5rem;
+  text-shadow: 0 3px 28px rgba(0, 0, 0, 0.46);
 }
 
 .hero-content p:not(.eyebrow) {
@@ -162,35 +172,36 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(7, 8, 23, 0.94), rgba(7, 8, 23, 0.58)),
-    url("../assets/images/banner-roster.png") center / cover no-repeat;
-  opacity: 0.95;
+    linear-gradient(90deg, rgba(7, 8, 23, 0.88), rgba(7, 8, 23, 0.5) 46%, rgba(7, 8, 23, 0.24)),
+    url("../assets/images/banner-roster.png") right center / auto 112% no-repeat;
+  opacity: 1;
 }
 
 .services-hero::before {
   background:
-    linear-gradient(90deg, rgba(7, 8, 23, 0.94), rgba(7, 8, 23, 0.58)),
-    url("../assets/images/banner-studio.png") center / cover no-repeat;
+    linear-gradient(90deg, rgba(7, 8, 23, 0.88), rgba(7, 8, 23, 0.5) 46%, rgba(7, 8, 23, 0.24)),
+    url("../assets/images/banner-studio.png") right center / auto 112% no-repeat;
 }
 
 .campaigns-hero::before {
   background:
-    linear-gradient(90deg, rgba(7, 8, 23, 0.94), rgba(7, 8, 23, 0.58)),
-    url("../assets/images/banner-arena.png") center / cover no-repeat;
+    linear-gradient(90deg, rgba(7, 8, 23, 0.88), rgba(7, 8, 23, 0.5) 46%, rgba(7, 8, 23, 0.24)),
+    url("../assets/images/banner-arena.png") right center / auto 112% no-repeat;
 }
 
 .contact-hero::before {
   background:
-    linear-gradient(90deg, rgba(7, 8, 23, 0.94), rgba(7, 8, 23, 0.58)),
-    url("../assets/images/banner-studio.png") center / cover no-repeat;
+    linear-gradient(90deg, rgba(7, 8, 23, 0.88), rgba(7, 8, 23, 0.5) 46%, rgba(7, 8, 23, 0.24)),
+    url("../assets/images/banner-studio.png") right center / auto 112% no-repeat;
 }
 
 .page-hero::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("../assets/images/iridescent-wave.png") center / cover no-repeat;
-  opacity: 0.35;
+  background: url("../assets/images/iridescent-wave.png") right center / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.26;
 }
 
 .page-hero-content {
