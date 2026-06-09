@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus Gaming | Agencia de talentos gaming</title>
+    <meta
+      name="description"
+      content="Agencia de talentos gaming para campañas con streamers, creators, eSports y audiencias jóvenes en México."
+    />
+    <link rel="icon" href="assets/images/nexus-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+  </head>
+  <body data-page="home" data-root=".">
+    <header class="site-shell">
+      <nav class="site-header" aria-label="Navegación principal">
+        <a class="brand" href="index.html" aria-label="Nexus Gaming inicio">
+          <img src="assets/images/nexus-logo.svg" alt="" />
+          <span>Nexus Gaming</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="main-nav" data-nav>
+          <a data-nav-link="home" href="index.html">Inicio</a>
+          <a data-nav-link="talentos" href="pages/talentos.html">Talentos</a>
+          <a data-nav-link="servicios" href="pages/servicios.html">Servicios</a>
+          <a data-nav-link="campanas" href="pages/campanas.html">Campañas</a>
+          <a data-nav-link="contacto" href="pages/contacto.html">Contacto</a>
+        </div>
+      </nav>
+
+      <section class="hero-banner" data-carousel aria-label="Banner principal">
+        <div class="banner-slide active" style="background-image: url('assets/images/banner-arena.png')"></div>
+        <div class="banner-slide" style="background-image: url('assets/images/banner-studio.png')"></div>
+        <div class="banner-slide" style="background-image: url('assets/images/banner-roster.png')"></div>
+        <div class="banner-tint"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">Agencia de talentos gaming</p>
+          <h1>Creators que convierten comunidad en campañas memorables.</h1>
+          <p>
+            Representamos streamers, casters y creadores gaming con métricas claras,
+            contratos formales y media kits listos para marcas.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="pages/talentos.html">Ver roster</a>
+            <a class="button button-secondary" href="pages/campanas.html">Planear campaña</a>
+          </div>
+          <div class="carousel-dots" data-carousel-dots aria-label="Controles del banner"></div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="metric-strip" aria-label="Indicadores de agencia">
+        <div class="container metric-grid" id="homeMetrics"></div>
+      </section>
+
+      <section class="section-band">
+        <div class="container split-intro">
+          <div class="section-heading">
+            <p class="eyebrow">Representación + campañas</p>
+            <h2>Una agencia hecha para el lenguaje gamer.</h2>
+          </div>
+          <p>
+            Nexus Gaming conecta marcas con talentos que ya tienen comunidad, ritmo de
+            contenido y credibilidad. La agencia se encarga del scouting, negociación,
+            estrategia creativa, seguimiento de métricas y entrega final.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-band section-band-alt">
+        <div class="container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="eyebrow">Roster destacado</p>
+              <h2>Gamers listos para campañas.</h2>
+            </div>
+            <a class="button button-secondary" href="pages/talentos.html">Explorar todos</a>
+          </div>
+          <div class="talent-grid featured" id="featuredTalent"></div>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Servicios</p>
+            <h2>Soluciones para marcas y creators.</h2>
+          </div>
+          <div class="service-grid" id="homeServices"></div>
+        </div>
+      </section>
+
+      <section class="section-band agency-band">
+        <div class="container agency-strip">
+          <div>
+            <p class="eyebrow">Para campañas con criterio</p>
+            <h2>Brief, selección de talento, ejecución y reporte en un mismo flujo.</h2>
+          </div>
+          <a class="button button-primary" href="pages/contacto.html">Solicitar propuesta</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>Nexus Gaming S.A. de C.V.</span>
+        <span>Agencia de talentos gaming en México</span>
+      </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

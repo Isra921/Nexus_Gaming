@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talentos | Nexus Gaming</title>
+    <link rel="icon" href="../assets/images/nexus-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body data-page="talentos" data-root="..">
+    <header class="site-shell compact-shell">
+      <nav class="site-header" aria-label="Navegación principal">
+        <a class="brand" href="../index.html" aria-label="Nexus Gaming inicio">
+          <img src="../assets/images/nexus-logo.svg" alt="" />
+          <span>Nexus Gaming</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="main-nav" data-nav>
+          <a data-nav-link="home" href="../index.html">Inicio</a>
+          <a data-nav-link="talentos" href="talentos.html">Talentos</a>
+          <a data-nav-link="servicios" href="servicios.html">Servicios</a>
+          <a data-nav-link="campanas" href="campanas.html">Campañas</a>
+          <a data-nav-link="contacto" href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <p class="eyebrow">Roster Nexus</p>
+          <h1>Talentos gamer de ejemplo</h1>
+          <p>Explora perfiles, plataformas, audiencias y estilos de contenido. Puedes filtrar y abrir cada perfil.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section-band">
+        <div class="container">
+          <div class="catalog-toolbar">
+            <div class="filter-tabs" aria-label="Filtros de talento">
+              <button class="chip active" data-filter-group="category" data-filter-value="all">Todos</button>
+              <button class="chip" data-filter-group="category" data-filter-value="FPS">FPS</button>
+              <button class="chip" data-filter-group="category" data-filter-value="MOBA">MOBA</button>
+              <button class="chip" data-filter-group="category" data-filter-value="Variedad">Variedad</button>
+              <button class="chip" data-filter-group="category" data-filter-value="Indie">Indie</button>
+            </div>
+            <label class="search-box">
+              Buscar talento
+              <input id="talentSearch" type="search" placeholder="Nombre, plataforma o juego" />
+            </label>
+          </div>
+          <div class="talent-grid" id="talentCatalog"></div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="talent-modal" id="talentModal">
+      <div class="modal-body" id="talentModalContent"></div>
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar">Cerrar</button>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>Nexus Gaming S.A. de C.V.</span>
+        <a href="contacto.html">Contratar talento</a>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

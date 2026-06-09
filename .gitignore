@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+.tmp/
+.pw-user-data/
+.pw-artifacts/
+.edge-profile/
+*.log

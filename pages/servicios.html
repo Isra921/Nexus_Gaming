@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servicios | Nexus Gaming</title>
+    <link rel="icon" href="../assets/images/nexus-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body data-page="servicios" data-root="..">
+    <header class="site-shell compact-shell">
+      <nav class="site-header" aria-label="Navegación principal">
+        <a class="brand" href="../index.html" aria-label="Nexus Gaming inicio">
+          <img src="../assets/images/nexus-logo.svg" alt="" />
+          <span>Nexus Gaming</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="main-nav" data-nav>
+          <a data-nav-link="home" href="../index.html">Inicio</a>
+          <a data-nav-link="talentos" href="talentos.html">Talentos</a>
+          <a data-nav-link="servicios" href="servicios.html">Servicios</a>
+          <a data-nav-link="campanas" href="campanas.html">Campañas</a>
+          <a data-nav-link="contacto" href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+      <section class="page-hero services-hero">
+        <div class="container page-hero-content">
+          <p class="eyebrow">Servicios de agencia</p>
+          <h1>Campañas para marcas y carrera para creators</h1>
+          <p>Desde una colaboración puntual hasta un programa con varios streamers y reporte ejecutivo.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section-band">
+        <div class="container">
+          <div class="service-grid" id="servicesPageGrid"></div>
+        </div>
+      </section>
+
+      <section class="section-band section-band-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Paquetes</p>
+            <h2>Formatos comerciales para arrancar rápido.</h2>
+          </div>
+          <div class="package-grid" id="packageGrid"></div>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="container faq-layout">
+          <div class="section-heading">
+            <p class="eyebrow">Preguntas frecuentes</p>
+            <h2>Lo que una marca suele preguntar antes de contratar.</h2>
+          </div>
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>Nexus Gaming S.A. de C.V.</span>
+        <a href="contacto.html">Cotizar servicio</a>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

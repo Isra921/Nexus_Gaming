@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campañas | Nexus Gaming</title>
+    <link rel="icon" href="../assets/images/nexus-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body data-page="campanas" data-root="..">
+    <header class="site-shell compact-shell">
+      <nav class="site-header" aria-label="Navegación principal">
+        <a class="brand" href="../index.html" aria-label="Nexus Gaming inicio">
+          <img src="../assets/images/nexus-logo.svg" alt="" />
+          <span>Nexus Gaming</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="main-nav" data-nav>
+          <a data-nav-link="home" href="../index.html">Inicio</a>
+          <a data-nav-link="talentos" href="talentos.html">Talentos</a>
+          <a data-nav-link="servicios" href="servicios.html">Servicios</a>
+          <a data-nav-link="campanas" href="campanas.html">Campañas</a>
+          <a data-nav-link="contacto" href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+      <section class="page-hero campaigns-hero">
+        <div class="container page-hero-content">
+          <p class="eyebrow">Planificador</p>
+          <h1>Diseña una campaña gamer en minutos</h1>
+          <p>Elige objetivo, presupuesto y cantidad de talentos para obtener un estimado inicial.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section-band">
+        <div class="container campaign-planner">
+          <form class="planner-card" id="campaignPlanner">
+            <label>
+              Objetivo de campaña
+              <select id="goalInput">
+                <option value="awareness">Awareness</option>
+                <option value="traffic">Tráfico a tienda</option>
+                <option value="conversion">Registros o ventas</option>
+              </select>
+            </label>
+            <label>
+              Talentos participantes
+              <input id="talentCountInput" type="number" min="1" max="12" value="4" />
+            </label>
+            <label>
+              Presupuesto estimado MXN
+              <input id="budgetInput" type="number" min="30000" step="5000" value="160000" />
+            </label>
+          </form>
+          <aside class="planner-output" id="plannerOutput"></aside>
+        </div>
+      </section>
+
+      <section class="section-band section-band-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Casos muestra</p>
+            <h2>Activaciones que una marca podría contratar.</h2>
+          </div>
+          <div class="case-grid" id="caseGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>Nexus Gaming S.A. de C.V.</span>
+        <a href="contacto.html">Enviar brief</a>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

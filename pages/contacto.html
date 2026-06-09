@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Nexus Gaming</title>
+    <link rel="icon" href="../assets/images/nexus-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body data-page="contacto" data-root="..">
+    <header class="site-shell compact-shell">
+      <nav class="site-header" aria-label="Navegación principal">
+        <a class="brand" href="../index.html" aria-label="Nexus Gaming inicio">
+          <img src="../assets/images/nexus-logo.svg" alt="" />
+          <span>Nexus Gaming</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="main-nav" data-nav>
+          <a data-nav-link="home" href="../index.html">Inicio</a>
+          <a data-nav-link="talentos" href="talentos.html">Talentos</a>
+          <a data-nav-link="servicios" href="servicios.html">Servicios</a>
+          <a data-nav-link="campanas" href="campanas.html">Campañas</a>
+          <a data-nav-link="contacto" href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+      <section class="page-hero contact-hero">
+        <div class="container page-hero-content">
+          <p class="eyebrow">Hablemos</p>
+          <h1>Cuéntanos qué quieres activar</h1>
+          <p>Simula el envío de un brief para marca o una solicitud de representación como creador.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section-band">
+        <div class="container contact-layout">
+          <form class="contact-form" id="contactForm">
+            <label>
+              Soy
+              <select id="contactType" required>
+                <option value="Marca">Marca</option>
+                <option value="Creador">Creador</option>
+              </select>
+            </label>
+            <label>
+              Nombre
+              <input id="nameInput" type="text" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Correo
+              <input id="emailInput" type="email" placeholder="correo@ejemplo.com" required />
+            </label>
+            <label>
+              Proyecto
+              <textarea id="messageInput" rows="6" placeholder="Describe campaña, talento o representación"></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Preparar solicitud</button>
+          </form>
+          <aside class="contact-result" id="contactResult">
+            <p class="eyebrow">Brief preview</p>
+            <h2>Tu solicitud aparecerá aquí.</h2>
+            <p>Completa el formulario para generar un resumen listo para enviar al equipo Nexus.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>Nexus Gaming S.A. de C.V.</span>
+        <span>contacto@nexusgaming.mx</span>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

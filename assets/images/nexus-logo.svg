@@ -1,0 +1,13 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nexus Gaming">
+  <rect x="10" y="10" width="140" height="140" rx="28" fill="#080A1E"/>
+  <path d="M37 116V44h18l50 44V44h18v72h-18L55 72v44H37Z" fill="url(#paint0_linear_1_2)"/>
+  <path d="M47 123h66" stroke="#75FFD6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M45 36h70" stroke="#EC5CFF" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="31" y1="45" x2="127" y2="119" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EC5CFF"/>
+      <stop offset="0.48" stop-color="#2F7DF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
