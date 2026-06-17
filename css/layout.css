@@ -264,9 +264,35 @@
 .service-grid,
 .talent-grid,
 .package-grid,
-.case-grid {
+.case-grid,
+.value-grid,
+.diff-grid,
+.roadmap-grid {
   display: grid;
   gap: 1rem;
+}
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.4rem;
+}
+
+.values-heading {
+  margin-bottom: 1.1rem;
+}
+
+.value-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.diff-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.roadmap-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .service-grid {
@@ -353,7 +379,9 @@
   .talent-grid.featured,
   .package-grid,
   .case-grid,
-  .metric-grid {
+  .metric-grid,
+  .value-grid,
+  .roadmap-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -417,7 +445,11 @@
   .talent-grid.featured,
   .package-grid,
   .case-grid,
-  .metric-grid {
+  .metric-grid,
+  .value-grid,
+  .diff-grid,
+  .roadmap-grid,
+  .mission-vision {
     grid-template-columns: 1fr;
   }
 

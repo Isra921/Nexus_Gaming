@@ -7,11 +7,73 @@
 .planner-output,
 .contact-form,
 .contact-result,
-.faq-item {
+.faq-item,
+.mv-card,
+.value-card,
+.diff-card,
+.roadmap-card {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
   box-shadow: var(--shadow);
+}
+
+.mv-card,
+.value-card,
+.diff-card,
+.roadmap-card {
+  display: grid;
+  gap: 0.6rem;
+  align-content: start;
+  padding: 1.2rem;
+  backdrop-filter: blur(16px);
+}
+
+.mv-card {
+  background:
+    linear-gradient(145deg, rgba(139, 92, 246, 0.16), rgba(34, 211, 238, 0.08)),
+    var(--surface);
+}
+
+.value-card h3,
+.diff-card h3,
+.roadmap-card h3 {
+  font-size: 1.12rem;
+}
+
+.diff-card {
+  background:
+    linear-gradient(145deg, rgba(236, 92, 255, 0.12), rgba(47, 125, 246, 0.08)),
+    var(--surface);
+}
+
+.roadmap-card {
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(135deg, var(--magenta), var(--cyan)) 1;
+}
+
+.roadmap-phase {
+  color: var(--mint);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.roadmap-time {
+  color: var(--muted-2);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.roadmap-card ul {
+  margin: 0.2rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--muted);
+}
+
+.roadmap-card li + li {
+  margin-top: 0.35rem;
 }
 
 .metric-card {

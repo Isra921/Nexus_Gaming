@@ -1,3 +1,81 @@
+export const brand = {
+  mission:
+    "Empoderar a los creadores de contenido gaming en México mediante campañas auténticas y profesionales, sentando las bases para expandir el impacto de nuestra comunidad y marcas aliadas a nivel regional.",
+  vision:
+    "Ser la agencia de influencers gamer número uno en México y Latinoamérica para 2030, reconocida por transformar el talento mexicano en líderes regionales y dar a las marcas globales acceso a la comunidad de habla hispana más grande del mundo con resultados de alto impacto.",
+};
+
+export const values = [
+  {
+    title: "Autenticidad Gamer",
+    description: "Respeto total a la cultura y al lenguaje de la comunidad. Nada de campañas forzadas.",
+  },
+  {
+    title: "Transparencia Tecnológica",
+    description: "Honestidad en métricas y resultados, sustentada en datos verificables.",
+  },
+  {
+    title: "Integridad Legal",
+    description: "Rigor administrativo y protección contractual para todos los aliados.",
+  },
+  {
+    title: "Innovación Continua",
+    description: "Adaptación ágil a los cambios de algoritmos y tendencias del sector.",
+  },
+];
+
+export const differentiators = [
+  {
+    title: "Dashboards de métricas propios",
+    description: "Tableros desarrollados en casa para seguir el desempeño de cada talento y campaña.",
+  },
+  {
+    title: "Métricas en tiempo real",
+    description: "Integración con APIs de Twitch, TikTok y YouTube sobre infraestructura en la nube.",
+  },
+  {
+    title: "Transparencia absoluta del ROI",
+    description: "Las marcas ven a dónde va cada peso y qué resultados genera, sin cajas negras.",
+  },
+  {
+    title: "Blindaje legal y administrativo",
+    description: "Contratos formales y respaldo administrativo que protegen a talentos y marcas.",
+  },
+];
+
+export const roadmap = [
+  {
+    phase: "Fase 1",
+    title: "Formalización legal y tecnológica",
+    timeframe: "Meses 1 – 3",
+    items: [
+      "Constitución de la S.A. de C.V.",
+      "Registro de marca y logotipo ante el IMPI",
+      "Despliegue de infraestructura en la nube y APIs",
+    ],
+  },
+  {
+    phase: "Fase 2",
+    title: "Atracción de talento y pruebas piloto",
+    timeframe: "Meses 3 – 6",
+    items: [
+      "Scouting para reclutar al menos 10 creadores",
+      "Lanzamiento del dashboard de métricas operativo",
+      "Primeras activaciones piloto",
+    ],
+  },
+  {
+    phase: "Fase 3",
+    title: "Expansión comercial",
+    timeframe: "Meses 6 – 12",
+    items: [
+      "Activación de marketing B2B",
+      "Contacto con al menos 40 marcas potenciales",
+      "Ejecución de un mínimo de 5 campañas comerciales",
+    ],
+  },
+];
+
 export const homeMetrics = [
   { label: "Talentos activos", value: "24+", detail: "Streamers y creators por categoría" },
   { label: "Campañas simuladas", value: "80K+", detail: "Views promedio por activación mid-tier" },
