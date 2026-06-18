@@ -1,13 +1,27 @@
-import { caseStudies, faqs, homeMetrics, packages, services, talents } from "./data.js";
+import {
+  brand,
+  caseStudies,
+  differentiators,
+  faqs,
+  homeMetrics,
+  packages,
+  roadmap,
+  services,
+  talents,
+  values,
+} from "./data.js";
 import {
   caseCard,
+  diffCard,
   faqItem,
   metricCard,
   money,
   packageCard,
+  roadmapCard,
   serviceCard,
   talentCard,
   talentModal,
+  valueCard,
 } from "./components.js";
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -58,6 +72,20 @@ function renderHome() {
   $("#featuredTalent").innerHTML = talents.slice(0, 3).map((talent) => talentCard(talent, rootPath, true)).join("");
   $("#homeServices").innerHTML = services.map(serviceCard).join("");
   renderMetricsPanels();
+
+  const missionText = $("#missionText");
+  if (missionText) missionText.textContent = brand.mission;
+  const visionText = $("#visionText");
+  if (visionText) visionText.textContent = brand.vision;
+
+  const valuesGrid = $("#valuesGrid");
+  if (valuesGrid) valuesGrid.innerHTML = values.map(valueCard).join("");
+
+  const diffGrid = $("#diffGrid");
+  if (diffGrid) diffGrid.innerHTML = differentiators.map(diffCard).join("");
+
+  const roadmapGrid = $("#roadmapGrid");
+  if (roadmapGrid) roadmapGrid.innerHTML = roadmap.map(roadmapCard).join("");
 }
 
 function sparklineSVG(values = [], stroke = "#7ef2c6") {

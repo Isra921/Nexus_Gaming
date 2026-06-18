@@ -14,6 +14,35 @@ export function metricCard(item) {
   `;
 }
 
+export function valueCard(item) {
+  return `
+    <article class="value-card">
+      <h3>${item.title}</h3>
+      <p>${item.description}</p>
+    </article>
+  `;
+}
+
+export function diffCard(item) {
+  return `
+    <article class="diff-card">
+      <h3>${item.title}</h3>
+      <p>${item.description}</p>
+    </article>
+  `;
+}
+
+export function roadmapCard(item) {
+  return `
+    <article class="roadmap-card">
+      <span class="roadmap-phase">${item.phase}</span>
+      <span class="roadmap-time">${item.timeframe}</span>
+      <h3>${item.title}</h3>
+      <ul>${item.items.map((entry) => `<li>${entry}</li>`).join("")}</ul>
+    </article>
+  `;
+}
+
 export function serviceCard(item) {
   return `
     <article class="service-card">
