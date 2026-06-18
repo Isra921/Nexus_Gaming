@@ -45,8 +45,8 @@
             contratos formales y media kits listos para marcas.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="pages/talentos.html">Ver roster</a>
-            <a class="button button-secondary" href="pages/campanas.html">Planear campaña</a>
+            <a class="button button-primary" href="pages/soy-streamer.html">Soy streamer</a>
+            <a class="button button-secondary" href="pages/soy-marca.html">Soy marca</a>
           </div>
           <div class="carousel-dots" data-carousel-dots aria-label="Controles del banner"></div>
         </div>
@@ -56,6 +56,18 @@
     <main>
       <section class="metric-strip" aria-label="Indicadores de agencia">
         <div class="container metric-grid" id="homeMetrics"></div>
+
+        <div class="container metrics-panels" aria-label="Paneles de métricas">
+          <div class="metrics-panel streamer-panel" id="streamerMetrics">
+            <h3>Vista del Streamer</h3>
+            <div class="panel-body" id="streamerMetricsBody">Cargando métricas...</div>
+          </div>
+
+          <div class="metrics-panel brand-panel" id="brandMetrics">
+            <h3>Vista de la Marca</h3>
+            <div class="panel-body" id="brandMetricsBody">Cargando métricas...</div>
+          </div>
+        </div>
       </section>
 
       <section class="section-band">
@@ -113,6 +125,9 @@
       </div>
     </footer>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js" integrity="sha512-YcsIPX0VY2r7m+GQhK+YqVJQ1X+0k1qv7R9Qz6x9sG5QK9l1QfQ8hGqgT9Yk1Z6z6q3Yl1Kf1+2b3q4Z5x6y7g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" integrity="sha512-+s3Y2Zf9rKq6Q3Yf5m2s8k1m1Y9y7m2q3x4z5a6s7d8f9g0h1j2k3l4m5n6o7p8q" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js" integrity="sha512-5xQ0gk2QK1b2l3m4n5o6p7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f3g4h5i6j7k8" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script type="module" src="js/main.js"></script>
   </body>
 </html>

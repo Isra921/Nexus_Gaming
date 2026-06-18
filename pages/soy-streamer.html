@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soy Streamer | Nexus Gaming</title>
+    <link rel="icon" href="../assets/images/nexus-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body data-page="soy-streamer" data-root="..">
+    <header class="site-shell">
+      <nav class="site-header" aria-label="Navegación principal">
+        <a class="brand" href="../index.html" aria-label="Nexus Gaming inicio">
+          <img src="../assets/images/nexus-logo.svg" alt="" />
+          <span>Nexus Gaming</span>
+        </a>
+        <div class="main-nav" data-nav>
+          <a data-nav-link="home" href="../index.html">Inicio</a>
+          <a data-nav-link="talentos" href="talentos.html">Talentos</a>
+          <a data-nav-link="servicios" href="servicios.html">Servicios</a>
+          <a data-nav-link="campanas" href="campanas.html">Campañas</a>
+          <a data-nav-link="contacto" href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-band">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">¿Eres streamer?</p>
+            <h2>Presenta tu propuesta visual y media kit</h2>
+          </div>
+          <p>Esta vista muestra lo que vería un streamer: métricas en vivo, KPIs y acciones recomendadas.</p>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="container">
+          <div class="metrics-panels">
+            <div class="metrics-panel streamer-panel">
+              <h3>Vista del Streamer</h3>
+              <div class="panel-body" id="streamerMetricsBody">Cargando métricas...</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>Nexus Gaming S.A. de C.V.</span>
+        <span>Agencia de talentos gaming en México</span>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>
